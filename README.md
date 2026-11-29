@@ -20,9 +20,9 @@ Ningunod
 5. **Ordenar por recompensa (`usort`):** Ordené las misiones filtradas de mayor a menor dinero usando `usort()` y el operador `<=>` antes de pintarlas en pantalla.
 
 ## Elementos destacables del desarrollo
-- **Código separado por carpetas (`includes/`):** Tener por un lado las plantillas (`header.php`, `footer.php`), por otro los datos (`datos.php`, `config.php`) y por otro las funciones hace que sea mucho más fácil tocar cualquier cosa sin romper el resto.
+- Tener por un lado las plantillas (`header.php`, `footer.php`), por otro los datos (`datos.php`, `config.php`) y por otro las funciones hace que sea mucho más fácil tocar cualquier cosa sin romper el resto.
 
-- **Flujo POST-Redirect-GET:** Validar en `procesar.php` y mandar los datos limpios por URL con `http_build_query()` evita problemas al recargar la página de resultados.
+- Validar en `procesar.php` y mandar los datos limpios por URL con `http_build_query()` evita problemas al recargar la página de resultados.
 
 ## Conclusiones personales
 La práctica me ha servido bastante para entender cómo estructurar un proyecto en PHP sin meter todo el código mezclado en un mismo archivo. También viene bien ver en un caso real por qué se usa `require_once` para la configuración y `include` para las vistas, además de que me ha venido hacerlo para practicar para el examen.
