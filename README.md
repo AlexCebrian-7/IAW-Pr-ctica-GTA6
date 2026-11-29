@@ -1,7 +1,7 @@
 # Práctica Guiada PHP: Los Santos Online (GTA VI)
 
 ## Enlace al repositorio GitHub
-- **Repositorio:** [Pega aquí la URL de tu repo]
+- **Repositorio:** https://github.com/AlexCebrian-7/IAW-Pr-ctica-GTA6
 
 ## Resumen de la práctica
 En esta práctica he montado una pequeña aplicación web en PHP tematizada en GTA VI (Los Santos Online) corriendo sobre un contenedor Docker con Nginx y PHP 8.3. La web permite registrar un agente mediante un formulario ('POST'), elegir protagonista y dificultad, validar que los campos no vayan vacíos y redirigir ('GET') a una pantalla de resultados donde se filtran las misiones correspondientes y se suma el dinero total que te llevas.
