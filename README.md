@@ -10,7 +10,7 @@ En esta práctica he montado una pequeña aplicación web en PHP tematizada en G
 - Está hecha tanto la práctica base como todas las mejoras propuestas al final.
 
 ## Problemas encontrados y su solución
-Ningunod
+No he tenido ningun problema.
 
 ## Mejoras realizadas
 1. **Función `generarEstrellas()`:** Saqué el bucle `for` que pintaba las estrellas de dificultad en `resultados.php` y lo metí en una función dentro de `includes/funciones.php` para dejar el HTML más limpio.
